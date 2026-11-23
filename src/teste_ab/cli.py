@@ -15,6 +15,7 @@ import typer
 from rich.console import Console
 from rich.table import Table
 
+from shared.execucao import atual, medir
 from shared.registro import configurar
 from shared.resultados import gravar_resultados
 from teste_ab.application.analise import Relatorio, analisar
@@ -97,6 +98,7 @@ def _para_json(relatorio: Relatorio, cenario: Cenario, plano: dict[str, Any]) ->
 
 
 @app.command("analisar")
+@medir("p6", "analisar")
 def analisar_comando(
     pessoas: Annotated[int, typer.Option(min=3_000, max=500_000)] = 60_000,
     semente: Annotated[int, typer.Option()] = 20261016,
@@ -105,6 +107,7 @@ def analisar_comando(
     """Gera o experimento, analisa na ordem certa e grava os números."""
     cenario = Cenario(pessoas=pessoas, semente=semente)
     relatorio = analisar(gerar(cenario))
+    atual().contar("pessoas", pessoas)
     tabela = Table(title="Pagou em 7 dias, contra o controle (dados simulados)")
     for coluna in ("mensagem", "diferença", "IC 95%", "p Holm", "efeito verdadeiro", "vence"):
         tabela.add_column(coluna)
