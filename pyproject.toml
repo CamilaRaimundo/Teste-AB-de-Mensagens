@@ -1,0 +1,38 @@
+# P6: Teste A/B de mensagens de cobrança, com método.
+#
+# Planeja a amostra, confere a divisão antes de olhar o resultado (SRM), mede o
+# efeito com correção para comparações múltiplas, reduz variância com CUPED e
+# protege a operação com uma métrica de não inferioridade. Dados simulados com
+# efeito verdadeiro conhecido, para o teste provar que a análise o recupera.
+
+[project]
+name = "teste-ab-mensagens"
+version = "1.0.0"
+description = "P6: teste A/B de mensagens de cobrança com SRM, CUPED e não inferioridade"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "shared",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scipy>=1.14",
+    "typer>=0.15",
+    "rich>=13.9",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/teste_ab"]
+
+[tool.uv.sources]
+shared = { workspace = true }
+
+[tool.coverage.run]
+source_pkgs = ["teste_ab"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 90
