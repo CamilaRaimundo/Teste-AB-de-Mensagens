@@ -1,0 +1,187 @@
+{
+  "bracos": {
+    "lembrete_curto": {
+      "descadastro": {
+        "aprovado": true,
+        "diferenca": -0.0006771481228354682,
+        "limite_superior": 0.0009782945776395226,
+        "margem": 0.005
+      },
+      "efeito_verdadeiro": 0.0,
+      "p_ajustado_holm": 0.34588956377240543,
+      "pagou_7d": {
+        "controle": 0.10766524252324705,
+        "diferenca": 0.0029414228130131698,
+        "ic_alto": 0.00905728576548254,
+        "ic_baixo": -0.0031744401394562015,
+        "p_valor": 0.34588956377240543,
+        "tratamento": 0.11060666533626022
+      },
+      "reducao_de_variancia_cuped": 0.16216267146062502,
+      "valor_7d_bruto": {
+        "controle": 92.04712741894949,
+        "diferenca": 6.11246447887531,
+        "ic_alto": 16.078624037462788,
+        "ic_baixo": -3.853695079712166,
+        "p_valor": 0.22932207363978294,
+        "tratamento": 98.1595918978248
+      },
+      "valor_7d_cuped": {
+        "controle": 91.85534042706509,
+        "diferenca": 6.494612786043092,
+        "ic_alto": 15.617419838249154,
+        "ic_baixo": -2.6281942661629696,
+        "p_valor": 0.1629152979009116,
+        "tratamento": 98.34995321310818
+      },
+      "vencedor": false
+    },
+    "valor_e_link": {
+      "descadastro": {
+        "aprovado": true,
+        "diferenca": 0.0010093116472266496,
+        "limite_superior": 0.0027303405423876803,
+        "margem": 0.005
+      },
+      "efeito_verdadeiro": 0.01875,
+      "p_ajustado_holm": 1.0293229669922693e-14,
+      "pagou_7d": {
+        "controle": 0.10766524252324705,
+        "diferenca": 0.025478668547985694,
+        "ic_alto": 0.03185452124402336,
+        "ic_baixo": 0.019102815851948028,
+        "p_valor": 5.146614834961347e-15,
+        "tratamento": 0.13314391107123275
+      },
+      "reducao_de_variancia_cuped": 0.16681504710159412,
+      "valor_7d_bruto": {
+        "controle": 92.04712741894949,
+        "diferenca": 15.816819044337478,
+        "ic_alto": 26.034120959383635,
+        "ic_baixo": 5.599517129291321,
+        "p_valor": 0.0024133019196762836,
+        "tratamento": 107.86394646328696
+      },
+      "valor_7d_cuped": {
+        "controle": 93.18734713083096,
+        "diferenca": 13.545814667290657,
+        "ic_alto": 22.872940999189428,
+        "ic_baixo": 4.218688335391885,
+        "p_valor": 0.004421861112603626,
+        "tratamento": 106.73316179812161
+      },
+      "vencedor": true
+    }
+  },
+  "dados": "simulados, com efeito verdadeiro conhecido",
+  "decisao": "adotar valor_e_link: +2,55 pontos de pagamento em 7 dias (IC 95% de 1,91 a 3,19), sem aumento de descadastro acima da margem.",
+  "espiada": {
+    "dias": 20,
+    "espiada_com_bonferroni": 0.02025,
+    "espiada_diaria": 0.25275,
+    "experimentos": 4000,
+    "horizonte_fixo": 0.05175
+  },
+  "pessoas_por_braco": {
+    "controle": 19895,
+    "lembrete_curto": 20044,
+    "valor_e_link": 20061
+  },
+  "plano": {
+    "efeito_minimo_detectavel_com_o_tamanho_real": 0.009768998138903149,
+    "efeito_minimo_planejado": 0.01,
+    "pessoas_por_grupo_necessarias": 19347,
+    "taxa_base_planejada": 0.11
+  },
+  "projeto": "p6-teste-ab-mensagens",
+  "segmentos": [
+    {
+      "braco": "valor_e_link",
+      "diferenca": 0.04549380482975063,
+      "efeito_verdadeiro": 0.035,
+      "faixa": "1-30",
+      "ic_alto": 0.05904763950661872,
+      "ic_baixo": 0.03193997015288254,
+      "p_ajustado_bh": 4.172035308388046e-10
+    },
+    {
+      "braco": "valor_e_link",
+      "diferenca": 0.01922346553595289,
+      "efeito_verdadeiro": 0.02,
+      "faixa": "31-60",
+      "ic_alto": 0.031870307885453204,
+      "ic_baixo": 0.006576623186452572,
+      "p_ajustado_bh": 0.007760823406072194
+    },
+    {
+      "braco": "valor_e_link",
+      "diferenca": 0.01177231805477183,
+      "efeito_verdadeiro": 0.01,
+      "faixa": "61-90",
+      "ic_alto": 0.02461121491381478,
+      "ic_baixo": -0.0010665788042711205,
+      "p_ajustado_bh": 0.11615612883288098
+    },
+    {
+      "braco": "valor_e_link",
+      "diferenca": 0.009797463171569862,
+      "efeito_verdadeiro": 0.0,
+      "faixa": "90+",
+      "ic_alto": 0.015575865052383578,
+      "ic_baixo": 0.004019061290756147,
+      "p_ajustado_bh": 0.0035520539997541374
+    },
+    {
+      "braco": "lembrete_curto",
+      "diferenca": 0.0027817749295606375,
+      "efeito_verdadeiro": 0.0,
+      "faixa": "1-30",
+      "ic_alto": 0.015805853293791743,
+      "ic_baixo": -0.01024230343467047,
+      "p_ajustado_bh": 0.7360678890720437
+    },
+    {
+      "braco": "lembrete_curto",
+      "diferenca": -0.004272639555970639,
+      "efeito_verdadeiro": 0.0,
+      "faixa": "31-60",
+      "ic_alto": 0.007810991502281366,
+      "ic_baixo": -0.016356270614222644,
+      "p_ajustado_bh": 0.6510231542575265
+    },
+    {
+      "braco": "lembrete_curto",
+      "diferenca": 0.0021500156129081738,
+      "efeito_verdadeiro": 0.0,
+      "faixa": "61-90",
+      "ic_alto": 0.014652489061133764,
+      "ic_baixo": -0.010352457835317417,
+      "p_ajustado_bh": 0.7360678890720437
+    },
+    {
+      "braco": "lembrete_curto",
+      "diferenca": 0.006874711676135979,
+      "efeito_verdadeiro": 0.0,
+      "faixa": "90+",
+      "ic_alto": 0.012471054675599946,
+      "ic_baixo": 0.001278368676672012,
+      "p_ajustado_bh": 0.03197974037281179
+    }
+  ],
+  "srm": {
+    "desbalanceado": false,
+    "p_valor": 0.6589879697218859
+  },
+  "srm_com_defeito_de_registro": {
+    "perda_1pct": {
+      "decisao": "adotar valor_e_link: +2,56 pontos de pagamento em 7 dias (IC 95% de 1,92 a 3,20), sem aumento de descadastro acima da margem.",
+      "desbalanceado": false,
+      "p_valor": 0.6032226223727339
+    },
+    "perda_5pct": {
+      "decisao": "não analisar: a divisão entre os grupos não bate com o sorteio (p = 2.3e-07). Investigar o registro antes de ler qualquer resultado.",
+      "desbalanceado": true,
+      "p_valor": 2.3056969455610673e-07
+    }
+  }
+}
