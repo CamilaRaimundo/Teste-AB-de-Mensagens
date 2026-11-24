@@ -180,12 +180,6 @@ uv run pytest p6-teste-ab-mensagens
 - O uplift por segmento é só leitura. Um modelo de uplift (T-learner ou
   floresta causal) seria o passo seguinte para escolher a mensagem por pessoa.
 
-## Uso de IA
-
-Este projeto foi estruturado com apoio de ferramentas de IA generativa.
-Modelagem, regras de negócio, revisão do código e conclusões foram revisadas e
-validadas por Camila Pereira Raimundo.
-
 ## Autora
 
 Camila Pereira Raimundo. [LinkedIn](https://www.linkedin.com/in/camila-pereira-raimundo)
