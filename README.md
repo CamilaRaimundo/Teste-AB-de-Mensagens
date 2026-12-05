@@ -1,5 +1,9 @@
 # P6. Teste A/B de mensagens de cobrança, com método
 
+[![CI](https://github.com/CamilaRaimundo/p6-teste-ab-mensagens/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CamilaRaimundo/p6-teste-ab-mensagens/actions/workflows/ci.yml)
+
+Parte do [portfólio de BI e ciência de dados](https://github.com/CamilaRaimundo/portfolio-dados) de Camila Pereira Raimundo. Página do projeto no site: [camila-raimundo.vercel.app/p6](https://camila-raimundo.vercel.app/p6).
+
 Experimento com três mensagens no primeiro acionamento do mês, analisado na
 ordem em que um experimento precisa ser lido:
 
@@ -138,8 +142,7 @@ flowchart TD
 ## Como rodar
 
 ```bash
-uv sync --all-packages --all-groups
-cd p6-teste-ab-mensagens
+uv sync --all-groups
 
 uv run python -m teste_ab planejar --taxa-base 0.11 --efeito-minimo 0.01
 uv run python -m teste_ab analisar          # grava resultados/resultados.json
@@ -149,7 +152,7 @@ uv run python -m teste_ab espiar            # experimentos A/A
 ## Como testar
 
 ```bash
-uv run pytest p6-teste-ab-mensagens
+uv run pytest
 ```
 
 53 testes, cobertura de 98,6%:
