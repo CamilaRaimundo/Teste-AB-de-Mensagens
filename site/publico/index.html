@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>P6. Teste A/B de mensagens de cobrança | Camila Pereira Raimundo</title>
+<meta name="description" content="Teste A/B de mensagens de cobrança: Qual mensagem faz mais gente pagar, e como saber que o resultado não é sorte?">
+<link rel="preload" href="fontes/atkinson-hyperlegible-next-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<svg class="definicoes" aria-hidden="true" focusable="false" width="0" height="0"><defs><pattern id="mm-fino" width="4" height="4" patternUnits="userSpaceOnUse"><path class="grade-fina" d="M4 0H0V4"/></pattern><pattern id="mm" width="20" height="20" patternUnits="userSpaceOnUse"><rect class="papel" width="20" height="20"/><rect width="20" height="20" fill="url(#mm-fino)"/><path class="grade-grossa" d="M20 0H0V20"/></pattern></defs></svg>
+<a class="pular" href="#conteudo">Pular para o projeto</a>
+<header class="topo">
+  <div class="faixa">
+    <p class="subtitulo">Portfólio de BI e ciência de dados, trilha de ciência de dados</p>
+    <h1>P6. Teste A/B de mensagens de cobrança</h1>
+    <p class="apresentacao">Projeto de Camila Pereira Raimundo. O gráfico e os números abaixo são gerados do resultado que o próprio projeto gravou ao rodar, sem número digitado à mão.</p>
+    <p class="acoes"><a class="botao" href="https://github.com/CamilaRaimundo/p6-teste-ab-mensagens">Ver o código no GitHub</a> <a class="link" href="https://camila-raimundo.vercel.app">Todos os projetos</a> <a class="link" href="https://www.linkedin.com/in/camila-pereira-raimundo">LinkedIn</a></p>
+  </div>
+</header>
+<main id="conteudo">
+  <section class="faixa" aria-label="Projeto">
+    
+<article class="projeto" id="p6" aria-labelledby="titulo-p6">
+  <div class="projeto-texto">
+    <p class="codigo">P6</p>
+    <h3 id="titulo-p6">Teste A/B de mensagens de cobrança</h3>
+    <p class="pergunta">Qual mensagem faz mais gente pagar, e como saber que o resultado não é sorte?</p>
+    <p><span class="selo">Dados simulados</span> <span class="fonte">Experimento simulado com efeito verdadeiro conhecido</span></p>
+    <dl class="numeros"><div class="numero"><dt>+2,55 pp</dt><dd>de pagamento em 7 dias com valor e link</dd></div><div class="numero"><dt>25,3%</dt><dd>de falso positivo olhando o resultado todo dia</dd></div><div class="numero"><dt>5,2%</dt><dd>olhando só no dia planejado</dd></div></dl>
+    <p class="achado">SRM antes do resultado, Holm na decisão e o segmento como hipótese, nunca como decisão.</p>
+    <ul class="ferramentas" aria-label="Ferramentas"><li>SciPy</li><li>SRM</li><li>CUPED</li><li>Holm</li><li>Benjamini-Hochberg</li></ul>
+    <p class="acoes"><a class="link" href="https://github.com/CamilaRaimundo/p6-teste-ab-mensagens">Código do P6 no GitHub</a></p>
+  </div>
+  <figure class="projeto-grafico">
+    <svg class="grafico" viewBox="0 0 560 204" role="img" aria-label="Efeito de cada mensagem no P6, com intervalo de 95%"><title>Efeito de cada mensagem no P6, com intervalo de 95%</title><desc>Pontos com intervalo da diferença de pagamento em 7 dias contra o controle; a linha marca o zero.</desc><rect class="folha" x="0" y="0" width="560" height="204" fill="url(#mm)"/><line class="referencia" x1="280.0" y1="28" x2="280.0" y2="168"/><text class="rotulo" x="286.0" y="22.0" text-anchor="start">sem efeito</text><text class="rotulo" x="16.0" y="50.0" text-anchor="start">Lembrete curto: +0,29 pp</text><line class="intervalo" x1="260.6" y1="76" x2="335.4" y2="76"/><circle class="ponto" cx="298.0" cy="76" r="7"/><text class="rotulo" x="16.0" y="114.0" text-anchor="start">Valor e link: +2,55 pp</text><line class="intervalo destaque" x1="396.8" y1="140" x2="474.8" y2="140"/><circle class="ponto destaque" cx="435.8" cy="140" r="7"/><text class="anotacao" x="16.0" y="194.0" text-anchor="start">pontos percentuais contra o controle</text></svg>
+    <details>
+      <summary>Ver os números do gráfico</summary>
+      <div class="tabela-rolagem"><table><tbody><tr><th scope="row">Lembrete curto</th><td>+0,29 pp, de −0,32 pp a +0,91 pp</td></tr><tr><th scope="row">Valor e link</th><td>+2,55 pp, de +1,91 pp a +3,19 pp</td></tr></tbody></table></div>
+    </details>
+  </figure>
+</article>
+  </section>
+</main>
+<footer class="faixa rodape">
+  <p>Dados reais: ONS, Dados Abertos (CC BY); State of Data Brazil, Data Hackers e Bain &amp; Company (CC BY-NC-SA 4.0). Fontes tipográficas Atkinson Hyperlegible Next e IBM Plex Mono, licença SIL OFL 1.1.</p>
+</footer>
+</body>
+</html>
