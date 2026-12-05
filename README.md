@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/CamilaRaimundo/p6-teste-ab-mensagens/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CamilaRaimundo/p6-teste-ab-mensagens/actions/workflows/ci.yml)
 
-Parte do [portfólio de BI e ciência de dados](https://github.com/CamilaRaimundo/portfolio-dados) de Camila Pereira Raimundo. Página do projeto no site: [camila-raimundo.vercel.app/p6](https://camila-raimundo.vercel.app/p6).
+Parte do [portfólio de BI e ciência de dados](https://github.com/CamilaRaimundo/portfolio-dados) de Camila Pereira Raimundo. Site do projeto: [camila-raimundo-p6.vercel.app](https://camila-raimundo-p6.vercel.app).
 
 Experimento com três mensagens no primeiro acionamento do mês, analisado na
 ordem em que um experimento precisa ser lido:
