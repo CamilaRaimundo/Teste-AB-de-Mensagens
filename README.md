@@ -19,6 +19,8 @@ ordem em que um experimento precisa ser lido:
 > ao teste conferir se a análise acha o que existe e não acha o que não
 > existe. Nenhum número aqui descreve uma operação real.
 
+![Olhar o resultado todo dia multiplica o falso positivo por 4,9.](docs/resultado.png)
+
 ## Por que este projeto existe
 
 Teste A/B aparece em quase toda vaga de cientista de dados pleno: "desenho e
