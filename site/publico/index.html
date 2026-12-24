@@ -5,47 +5,74 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
 <title>Teste A/B de Mensagens | Camila Pereira Raimundo</title>
-<meta name="description" content="Teste A/B de Mensagens: Qual mensagem faz mais gente pagar, e como saber que o resultado não é sorte?">
-<link rel="preload" href="fontes/atkinson-hyperlegible-next-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilo.css">
+<meta name="description" content="Qual mensagem faz mais gente pagar, e como saber que o resultado não é sorte?">
+<meta name="author" content="Camila Pereira Raimundo">
+<link rel="canonical" href="https://teste-ab-de-mensagens.vercel.app">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Camila Pereira Raimundo">
+<meta property="og:title" content="Teste A/B de Mensagens | Camila Pereira Raimundo">
+<meta property="og:description" content="Qual mensagem faz mais gente pagar, e como saber que o resultado não é sorte?">
+<meta property="og:url" content="https://teste-ab-de-mensagens.vercel.app">
+<meta property="og:image" content="https://teste-ab-de-mensagens.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fontes/atkinson-hyperlegible-next-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/estilo.css">
 </head>
 <body>
 <svg class="definicoes" aria-hidden="true" focusable="false" width="0" height="0"><defs><pattern id="mm-fino" width="4" height="4" patternUnits="userSpaceOnUse"><path class="grade-fina" d="M4 0H0V4"/></pattern><pattern id="mm" width="20" height="20" patternUnits="userSpaceOnUse"><rect class="papel" width="20" height="20"/><rect width="20" height="20" fill="url(#mm-fino)"/><path class="grade-grossa" d="M20 0H0V20"/></pattern></defs></svg>
-<a class="pular" href="#conteudo">Pular para o projeto</a>
+<a class="pular" href="#conteudo">Pular para o resultado</a>
 <header class="topo">
   <div class="faixa">
-    <p class="subtitulo">Portfólio de Ciência de Dados, ciência de dados</p>
+    <p class="subtitulo"><a href="https://camila-raimundo.vercel.app">Camila Pereira Raimundo, Cientista de Dados</a></p>
     <h1>Teste A/B de Mensagens</h1>
-    <p class="apresentacao">Projeto de Camila Pereira Raimundo. O gráfico e os números abaixo são gerados do resultado que o próprio projeto gravou ao rodar, sem número digitado à mão.</p>
-    <p class="acoes"><a class="botao" href="https://github.com/CamilaRaimundo/Teste-AB-de-Mensagens">Ver o código no GitHub</a> <a class="link" href="https://camila-raimundo.vercel.app">Todos os projetos</a> <a class="link" href="https://www.linkedin.com/in/camila-pereira-raimundo">LinkedIn</a></p>
+    <p class="pergunta">Qual mensagem faz mais gente pagar, e como saber que o resultado não é sorte?</p>
+    <p class="origem"><span class="selo">Dados simulados</span> <span class="fonte">Experimento simulado com efeito verdadeiro conhecido</span></p>
+    <p class="acoes"><a class="botao" href="https://github.com/CamilaRaimundo/Teste-AB-de-Mensagens">Ver o código no GitHub</a> <a class="link" href="https://camila-raimundo.vercel.app">Todos os projetos</a></p>
   </div>
 </header>
 <main id="conteudo">
-  <section class="faixa" aria-label="Projeto">
-    
-<article class="projeto" id="teste-ab-de-mensagens" aria-labelledby="titulo-teste-ab-de-mensagens">
-  <div class="projeto-texto">
-    <h3 id="titulo-teste-ab-de-mensagens">Teste A/B de Mensagens</h3>
-    <p class="pergunta">Qual mensagem faz mais gente pagar, e como saber que o resultado não é sorte?</p>
-    <p><span class="selo">Dados simulados</span> <span class="fonte">Experimento simulado com efeito verdadeiro conhecido</span></p>
-    <dl class="numeros"><div class="numero"><dt>+2,55 pp</dt><dd>de pagamento em 7 dias com valor e link</dd></div><div class="numero"><dt>25,3%</dt><dd>de falso positivo olhando o resultado todo dia</dd></div><div class="numero"><dt>5,2%</dt><dd>olhando só no dia planejado</dd></div></dl>
-    <p class="achado">SRM antes do resultado, Holm na decisão e o segmento como hipótese, nunca como decisão.</p>
-    <ul class="ferramentas" aria-label="Ferramentas"><li>SciPy</li><li>SRM</li><li>CUPED</li><li>Holm</li><li>Benjamini-Hochberg</li></ul>
-    <p class="acoes"><a class="link" href="https://github.com/CamilaRaimundo/Teste-AB-de-Mensagens">Código no GitHub</a></p>
-  </div>
-  <figure class="projeto-grafico">
-    <svg class="grafico" viewBox="0 0 560 204" role="img" aria-label="Efeito de cada mensagem, com intervalo de 95%"><title>Efeito de cada mensagem, com intervalo de 95%</title><desc>Pontos com intervalo da diferença de pagamento em 7 dias contra o controle; a linha marca o zero.</desc><rect class="folha" x="0" y="0" width="560" height="204" fill="url(#mm)"/><line class="referencia" x1="280.0" y1="28" x2="280.0" y2="168"/><text class="rotulo" x="286.0" y="22.0" text-anchor="start">sem efeito</text><text class="rotulo" x="16.0" y="50.0" text-anchor="start">Lembrete curto: +0,29 pp</text><line class="intervalo" x1="260.6" y1="76" x2="335.4" y2="76"/><circle class="ponto" cx="298.0" cy="76" r="7"/><text class="rotulo" x="16.0" y="114.0" text-anchor="start">Valor e link: +2,55 pp</text><line class="intervalo destaque" x1="396.8" y1="140" x2="474.8" y2="140"/><circle class="ponto destaque" cx="435.8" cy="140" r="7"/><text class="anotacao" x="16.0" y="194.0" text-anchor="start">pontos percentuais contra o controle</text></svg>
+  <section class="faixa resultado" aria-labelledby="titulo-resultado">
+    <div class="projeto-texto">
+      <h2 id="titulo-resultado">Resultado</h2>
+      <dl class="numeros"><div class="numero"><dt>+2,55 pp</dt><dd>de pagamento em 7 dias com valor e link</dd></div><div class="numero"><dt>25,3%</dt><dd>de falso positivo olhando o resultado todo dia</dd></div><div class="numero"><dt>5,2%</dt><dd>olhando só no dia planejado</dd></div></dl>
+      <p class="achado">Olhar o resultado todo dia multiplica o falso positivo por 4,9.</p>
+    </div>
+    <figure class="projeto-grafico">
+    <svg class="grafico" viewBox="0 0 560 180" role="img" aria-label="Efeito de cada mensagem, com intervalo de 95%"><title>Efeito de cada mensagem, com intervalo de 95%</title><desc>Pontos com intervalo da diferença de pagamento em 7 dias contra o controle; a linha marca o zero.</desc><rect class="folha" x="0" y="0" width="560" height="180" fill="url(#mm)"/><line class="referencia" x1="280.0" y1="38" x2="280.0" y2="66"/><line class="referencia" x1="280.0" y1="102" x2="280.0" y2="130"/><text class="rotulo" x="288.0" y="122.0" text-anchor="start">sem efeito</text><text class="rotulo" x="16.0" y="26.0" text-anchor="start">Lembrete curto: +0,29 pp</text><line class="intervalo" x1="260.6" y1="52" x2="335.4" y2="52"/><circle class="ponto" cx="298.0" cy="52" r="7"/><text class="rotulo" x="16.0" y="90.0" text-anchor="start">Valor e link: +2,55 pp</text><line class="intervalo destaque" x1="396.8" y1="116" x2="474.8" y2="116"/><circle class="ponto destaque" cx="435.8" cy="116" r="7"/><text class="anotacao" x="16.0" y="170.0" text-anchor="start">pontos percentuais contra o controle</text></svg>
     <details>
       <summary>Ver os números do gráfico</summary>
       <div class="tabela-rolagem"><table><tbody><tr><th scope="row">Lembrete curto</th><td>+0,29 pp, de −0,32 pp a +0,91 pp</td></tr><tr><th scope="row">Valor e link</th><td>+2,55 pp, de +1,91 pp a +3,19 pp</td></tr></tbody></table></div>
     </details>
   </figure>
-</article>
   </section>
+  <section class="faixa secao" aria-labelledby="titulo-metodo">
+    <h2 id="titulo-metodo">Como foi feito</h2>
+    <ol class="metodo"><li><h3>Planejar antes de rodar</h3><p>Tamanho de amostra e duração saem do efeito mínimo que interessa, e não do momento em que o resultado agrada.</p></li><li><h3>Conferir a divisão dos grupos</h3><p>Se o teste de proporção acusa sorteio desbalanceado, a análise para e o registro é investigado.</p></li><li><h3>Menos ruído, mesma amostra</h3><p>O CUPED usa o comportamento anterior ao teste para reduzir a variância, e Holm corrige as várias comparações.</p></li><li><h3>Descadastro como proteção</h3><p>Uma mensagem que recupera mais e irrita mais não ganha: a métrica de proteção tem teste próprio.</p></li></ol>
+    <ul class="ferramentas" aria-label="Ferramentas"><li>SciPy</li><li>SRM</li><li>CUPED</li><li>Holm</li><li>Benjamini-Hochberg</li></ul>
+  </section>
+  <section class="faixa secao" aria-labelledby="titulo-limites">
+    <h2 id="titulo-limites">Até onde vale</h2>
+    <ul class="limites"><li>O efeito simulado é constante no tempo. Na prática, novidade costuma perder força.</li><li>A correção usada para olhar o resultado todo dia é conservadora; o caminho seguinte é um teste sequencial próprio.</li></ul>
+  </section>
+  <nav class="faixa vizinhos" aria-label="Outros projetos">
+    <a href="https://propensao-a-pagamento.vercel.app"><span>Anterior</span> Propensão a Pagamento</a>
+    <a href="https://previsao-energia-solar.vercel.app"><span>Próximo</span> Previsão de Energia Solar no Nordeste</a>
+  </nav>
 </main>
-<footer class="faixa rodape">
-  <p>Dados reais: ONS, Dados Abertos (CC BY); State of Data Brazil, Data Hackers e Bain &amp; Company (CC BY-NC-SA 4.0). Fontes tipográficas Atkinson Hyperlegible Next e IBM Plex Mono, licença SIL OFL 1.1.</p>
+<footer class="rodape">
+  <div class="faixa">
+    <p class="contato"><a href="https://www.linkedin.com/in/camila-pereira-raimundo">LinkedIn</a> <a href="https://github.com/CamilaRaimundo">GitHub</a></p>
+    
+    <p>Fontes tipográficas Atkinson Hyperlegible Next e IBM Plex Mono, licença SIL OFL 1.1.</p>
+  </div>
 </footer>
 </body>
 </html>
