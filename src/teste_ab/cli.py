@@ -1,6 +1,6 @@
-"""Linha de comando do P6.
+"""Linha de comando do Teste A/B de Mensagens.
 
-p6 planejar     tamanho por grupo e duração, antes de começar
+python -m teste_ab planejar     tamanho por grupo e duração, antes de começar
 p6 analisar     gera o experimento simulado, analisa e grava os resultados
 p6 espiar       mostra quanto a espiada diária infla o falso positivo
 """
@@ -28,7 +28,7 @@ from teste_ab.domain.planejamento import (
 from teste_ab.infrastructure.simulador import BRACOS, Cenario, gerar
 
 app = typer.Typer(
-    help="P6: teste A/B de mensagens de cobrança. Dados simulados.",
+    help="Teste A/B de mensagens de cobrança. Dados simulados.",
     no_args_is_help=True,
     add_completion=False,
 )
@@ -55,7 +55,7 @@ def planejar(
 
 def _para_json(relatorio: Relatorio, cenario: Cenario, plano: dict[str, Any]) -> dict[str, Any]:
     return {
-        "projeto": "p6-teste-ab-mensagens",
+        "projeto": "Teste-AB-de-Mensagens",
         "dados": "simulados, com efeito verdadeiro conhecido",
         "plano": plano,
         "pessoas_por_braco": relatorio.pessoas_por_braco,
@@ -98,7 +98,7 @@ def _para_json(relatorio: Relatorio, cenario: Cenario, plano: dict[str, Any]) ->
 
 
 @app.command("analisar")
-@medir("p6", "analisar")
+@medir("teste_ab", "analisar")
 def analisar_comando(
     pessoas: Annotated[int, typer.Option(min=3_000, max=500_000)] = 60_000,
     semente: Annotated[int, typer.Option()] = 20261016,

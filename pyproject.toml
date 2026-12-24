@@ -1,4 +1,4 @@
-# P6: Teste A/B de mensagens de cobrança, com método.
+# Teste A/B de mensagens de cobrança, com método.
 #
 # Planeja a amostra, confere a divisão antes de olhar o resultado (SRM), mede o
 # efeito com correção para comparações múltiplas, reduz variância com CUPED e
@@ -8,7 +8,7 @@
 [project]
 name = "teste-ab-mensagens"
 version = "1.0.0"
-description = "P6: teste A/B de mensagens de cobrança com SRM, CUPED e não inferioridade"
+description = "Teste A/B de mensagens de cobrança com SRM, CUPED e não inferioridade"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "shared",
