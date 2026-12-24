@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://teste-ab-de-mensagens.vercel.app/sitemap.xml

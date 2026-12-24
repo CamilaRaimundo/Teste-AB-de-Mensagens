@@ -1,4 +1,4 @@
-# Guia de estudo do P6
+# Guia de estudo do Teste A/B de Mensagens
 
 Teste A/B é o assunto em que entrevista de ciência de dados mais pega gente
 boa de modelo. As perguntas são de processo: "quanto tempo você deixa

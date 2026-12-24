@@ -1,1 +1,1 @@
-"""P6: teste A/B de mensagens de cobrança."""
+"""Teste A/B de mensagens de cobrança."""
